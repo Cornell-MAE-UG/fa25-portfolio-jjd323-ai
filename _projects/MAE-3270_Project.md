@@ -16,3 +16,20 @@ image: /assets/images/MAE3270_PartPic.png
      style="float: none; display: block; width: 100%; max-width: 100%; margin: 1.5rem 0;">
 
 <div style="clear: both;"></div>
+
+<h2>1.2</h2>
+<p>A static structural analysis was also run on the given geometry for the torque wrench. Screenshots of the results and interpretation is below.</p>
+
+<img src="{{ '/assets/images/MAE3270_Initial_Deflection.png' | relative_url }}"
+     alt="MAE 3270 hand calculation results table"
+     class="project-image"
+     style="float: none; display: block; width: 100%; max-width: 100%; margin: 1.5rem 0;">
+
+<div style="clear: both;"></div>
+
+<img src="{{ '/assets/images/MAE3270_Initial_Stress.png' | relative_url }}"
+     alt="MAE 3270 hand calculation results table"
+     class="project-image"
+     style="float: none; display: block; width: 100%; max-width: 100%; margin: 1.5rem 0;">
+
+<div style="clear: both;"></div>
