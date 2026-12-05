@@ -33,3 +33,6 @@ image: /assets/images/MAE3270_PartPic.png
      style="float: none; display: block; width: 100%; max-width: 100%; margin: 1.5rem 0;">
 
 <div style="clear: both;"></div>
+
+
+<p>The Ansys analysis provided a maximum deflection of .4667 inches, and a maximum normal stress (ignoring stress concentrations at the head of the wrench) of 35.511 ksi. These are in-line with the hand calculations, as they yield a max deflection of .421 in and a max normal stress of 35.556 ksi.</p>
