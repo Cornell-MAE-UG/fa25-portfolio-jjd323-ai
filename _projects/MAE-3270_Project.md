@@ -7,7 +7,7 @@ technologies: [Autodesk Fusion, 3D Printing]
 image: /assets/images/MAE3270_PartPic.png
 ---
 <h2>1.1</h2>
-<p>The hand calculations were run on the given geometry for the torque wrench. The results are summarized in the table below.</p>
+<p> (#1) The hand calculations were run on the given geometry for the torque wrench. The results are summarized in the table below.</p>
 
 <p><strong>Hand Calculation Results</strong></p>
 <img src="{{ '/assets/images/MAE3270_HandCalcsResults.png' | relative_url }}"
@@ -17,8 +17,7 @@ image: /assets/images/MAE3270_PartPic.png
 
 <div style="clear: both;"></div>
 
-<h2>1.2</h2>
-<p>A static structural analysis was also run on the given geometry for the torque wrench. Screenshots of the results and interpretation is below.</p>
+<p> (#2) A static structural analysis was also run on the given geometry for the torque wrench. Screenshots of the results and interpretation is below.</p>
 
 <img src="{{ '/assets/images/MAE3270_Initial_Deflection.png' | relative_url }}"
      alt="MAE 3270 hand calculation results table"
@@ -36,3 +35,5 @@ image: /assets/images/MAE3270_PartPic.png
 
 
 <p>The Ansys analysis provided a maximum deflection of .4667 inches, and a maximum normal stress (ignoring stress concentrations at the head of the wrench) of 35.511 ksi. These are in-line with the hand calculations, as they yield a max deflection of .421 in and a max normal stress of 35.556 ksi.</p>
+
+<h2>1.2</h2>
