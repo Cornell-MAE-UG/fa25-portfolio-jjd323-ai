@@ -17,3 +17,12 @@ image: /assets/images/FluidsPic.jpg
     <i class="bi bi-play-circle-fill" style="margin-right: 8px;"></i>Fluid Mechanical Dissection Video Here
   </a>
 </div>
+
+<div style="text-align: center; margin: 2rem 0;">
+  <a href="https://youtu.be/hdMkPCQ-9YI?si=PYzj8o_amsuGgMx7" target="_blank" rel="noopener"
+     style="display: inline-block; padding: 14px 28px; background: #cc0000; color: #ffffff;
+            font-size: 1.15rem; font-weight: 600; text-decoration: none; border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+    <i class="bi bi-play-circle-fill" style="margin-right: 8px;"></i>Fluid Mechanical Teardown Video Here
+  </a>
+</div>
