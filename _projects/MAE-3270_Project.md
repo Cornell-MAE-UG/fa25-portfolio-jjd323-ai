@@ -59,6 +59,33 @@ The FEM and hand calculation results are close, but there is still a discrepancy
 
 *(#2)* The material used was found in Granta, and it is High alloy steel, AF1410, solution treated and overaged. Its relevant mechanical properties and physical properties are summarized in the table below.
 
+<h3>Design Calculations</h3>
+
+<table class="table table-bordered" style="text-align: center;">
+  <thead class="table-dark">
+    <tr><th>Refined design (hand calcs)</th><th>Actual</th><th>Minimum required</th><th>Status</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Deflection (in)</td><td>1.051</td><td>1.0</td><td class="table-success">PASS</td></tr>
+    <tr><td>Static safety factor</td><td>2.905</td><td>2.0</td><td class="table-success">PASS</td></tr>
+    <tr><td>Fracture safety factor</td><td>5.005</td><td>2.0</td><td class="table-success">PASS</td></tr>
+    <tr><td>Fatigue safety factor</td><td>1.716</td><td>1.5</td><td class="table-success">PASS</td></tr>
+  </tbody>
+</table>
+
+<iframe src="https://docs.google.com/spreadsheets/d/16s8nFa3Yf0j7dz_RCMBwX43EzeatsIu5B4_uVVHxqew/preview?gid=0"
+        title="Torque wrench calculations spreadsheet" loading="lazy"
+        style="width: 100%; height: 520px; border: 1px solid #ccc; border-radius: 8px;"></iframe>
+
+<div style="text-align: center; margin: 1.5rem 0;">
+  <a href="https://docs.google.com/spreadsheets/d/16s8nFa3Yf0j7dz_RCMBwX43EzeatsIu5B4_uVVHxqew/edit?gid=0"
+     target="_blank" rel="noopener"
+     style="display: inline-block; padding: 12px 24px; background: #188038; color: #ffffff;
+            font-weight: 600; text-decoration: none; border-radius: 8px;">
+    <i class="bi bi-file-earmark-spreadsheet" style="margin-right: 8px;"></i>Open Full Calculations Spreadsheet
+  </a>
+</div>
+
 **Table 1: Relevant Properties of AF1410 High Alloy Steel**
 
 | Property | Range | Units |
