@@ -132,7 +132,7 @@ The load was applied to the face at the end of the wrench, and generates a torqu
 
 <p style="text-align:center;"><em>Price</em> = ρ · $ · <em>V</em></p>
 
-Granta indicates the AF1410 High Alloy Steel is recyclable but not functionally recyclable. This means that the material can be reused at the end of its life, but is unable to be made into a material of comparable quality. Granta also indicates that the material is acceptable to be used around fresh water and is susceptible to stress corrosion cracking if exposed to chloride. From a machining perspective this steel cannot be cast, but can be cold formed, hot formed, or press formed. The recommended machining speed from Granta is 10 spm and it is noted the material is good for welding.
+Granta indicates the AF1410 High Alloy Steel is recyclable but not functionally recyclable. This means that the material can be reused at the end of its life, but is unable to be made into a material of comparable quality. Granta also indicates that the material is acceptable to be used around fresh water and is susceptible to stress corrosion cracking if exposed to chloride. From a machining perspective this steel cannot be cast, but can be cold formed, hot formed, or press formed. The recommended machining speed from Granta is 10 sfm and it is noted the material is good for welding.
 
 ### 2.2: Reflection
 
