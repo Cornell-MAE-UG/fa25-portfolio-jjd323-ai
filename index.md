@@ -9,7 +9,7 @@ title: Joseph D'Arcangelo
 ![Profile Picture]({{ "assets/images/SPD-Headshot.jpg" | relative_url }}){: class="profile-image"}
 
  
-My name is Joseph D'Arcangelo, and I am a sophomore mechanical engineering student at Cornell University. I am passionate about mechanical engineering, and I am specifically interested in mechanical design and system analysis. I plan to minor in aerospace engineering.
+My name is Joseph D'Arcangelo, and I am a junior mechanical engineering student at Cornell University. I am passionate about mechanical engineering, and I am specifically interested in mechanical design and system analysis. I plan to minor in aerospace engineering.
 
 I am currently on the Cornell Rocketry Project Team, and also involved in Cornell NiCE (Nuclear is Clean Energy) and am always interested in learning more about planes, cars, and nuclear power. Especially the applications of mechanical design and analysis in these industries.
 
