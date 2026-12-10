@@ -1,6 +1,6 @@
 ---
 layout: project
-order: 5
+order: 3
 title: MAE 3270 Project
 description: Torque Wrench Design
 technologies: [SolidWorks, Ansys, Granta]
